@@ -1,0 +1,78 @@
+country_code,country_name,region_name,incgroup,welfare_type,first_year,last_year,n_surveys,pop,first_mid_oecd,last_mid_oecd,mid_oecd_trend,mid_oecd_class,mid_pew_trend,mid_pew_class,mid_dar_trend,mid_dar_class,mid_abs_trend,mid_abs_class,income_mid60_trend,income_mid60_class,low_oecd_change,high_oecd_change,mid_oecd_change,span
+LUX,Luxembourg,Europe & Central Asia,Yüksek,income,2003,2018,16,607950.0,61.1837,54.9387,-3.6207,daraldı,-4.6553,daraldı,-4.176,daraldı,-2.9179,daraldı,-0.4397,yatay,2.3093,2.0688,-4.3781,15
+PSE,West Bank and Gaza,"Middle East, North Africa, Afghanistan & Pakistan",Alt-orta,consumption,2010,2023,4,5165775.0,55.886,52.0112,-2.8775,daraldı,-3.4693,daraldı,-3.8326,daraldı,2.2516,genişledi,2.241,genişledi,3.6824,0.1924,-3.8748,13
+DNK,Denmark,Europe & Central Asia,Yüksek,income,2003,2018,16,5793636.0,70.3764,67.5155,-2.3433,daraldı,-2.3106,daraldı,-1.3518,daraldı,-5.2002,daraldı,-1.5786,daraldı,1.3963,1.6156,-3.0118,15
+EST,Estonia,Europe & Central Asia,Yüksek,income,2003,2023,21,1370286.0,56.2512,60.5507,-2.1045,daraldı,0.2255,yatay,-2.6722,daraldı,19.2795,genişledi,0.8007,yatay,2.823,-0.5145,-2.3085,20
+SWE,Sweden,Europe & Central Asia,Yüksek,income,2003,2023,21,10536632.0,69.5134,65.5307,-1.9935,daraldı,-2.4887,daraldı,-2.4105,daraldı,-5.5128,daraldı,-0.663,yatay,1.6391,1.8503,-3.4894,20
+PAK,Pakistan,"Middle East, North Africa, Afghanistan & Pakistan",Alt-orta,consumption,2001,2024,10,253639398.0,67.9646,60.2953,-1.8284,daraldı,-0.9115,yatay,-1.4075,daraldı,0.4989,yatay,-0.2557,yatay,1.9404,0.5869,-2.5273,23
+EGY,"Egypt, Arab Rep.","Middle East, North Africa, Afghanistan & Pakistan",Alt-orta,consumption,2010,2021,5,112236164.34,66.041,67.0765,-1.6136,belirsiz,-0.6146,yatay,-1.4178,belirsiz,0.0651,yatay,0.6568,yatay,0.1719,-1.2074,1.0355,11
+NOR,Norway,Europe & Central Asia,Yüksek,income,2003,2019,17,5347896.0,70.2804,68.5875,-1.5666,daraldı,-2.0171,daraldı,-1.2563,daraldı,-13.3659,daraldı,0.4389,yatay,1.9638,0.2965,-2.2603,16
+ETH,Ethiopia,Sub-Saharan Africa,Düşük,consumption,1995,2021,6,122138588.0,54.1216,60.4051,-1.4309,daraldı,-1.8875,daraldı,-2.2952,daraldı,0.0,yatay,0.3799,yatay,1.0981,0.2199,-1.318,26
+USA,United States,North America,Yüksek,income,2002,2024,23,340110988.0,50.3159,46.88,-1.2776,daraldı,-1.2013,daraldı,-0.7278,yatay,-4.11,daraldı,-0.3228,yatay,0.7257,1.8641,-2.5898,22
+MLT,Malta,"Middle East, North Africa, Afghanistan & Pakistan",Yüksek,income,2006,2023,18,552747.0,64.6859,60.9053,-1.1375,daraldı,-0.7863,yatay,-0.2089,yatay,-1.7654,daraldı,-1.3085,daraldı,0.4331,2.2473,-2.6803,17
+LTU,Lithuania,Europe & Central Asia,Yüksek,income,2004,2023,20,2871585.0,55.0546,55.4395,-1.0942,daraldı,-0.2908,yatay,-0.8479,yatay,22.8977,genişledi,-0.9992,yatay,0.6783,0.4286,-1.1069,19
+DEU,Germany,Europe & Central Asia,Yüksek,income,1991,2022,32,83177813.0,61.7154,60.632,-1.0822,daraldı,-1.4528,daraldı,-0.9433,yatay,-3.4522,daraldı,-0.522,yatay,1.8533,0.8489,-2.7022,31
+IRN,"Iran, Islamic Rep.","Middle East, North Africa, Afghanistan & Pakistan",Üst-orta,consumption,2011,2023,13,90829284.13,55.1399,56.0304,-0.8859,yatay,-1.2081,daraldı,-1.0615,daraldı,-0.6043,yatay,-0.5872,yatay,0.3482,0.309,-0.6572,12
+ITA,Italy,Europe & Central Asia,Yüksek,income,2003,2023,21,58984216.0,57.1676,57.0722,-0.7914,yatay,-1.0173,daraldı,-0.6731,yatay,-1.4489,daraldı,0.0746,yatay,0.3983,0.0206,-0.4189,20
+AUT,Austria,Europe & Central Asia,Yüksek,income,2003,2023,21,9131761.0,63.8986,63.0333,-0.4683,yatay,-0.3521,yatay,-0.6562,yatay,-5.0713,daraldı,0.2949,yatay,1.6132,-0.6122,-1.001,20
+COL,Colombia,Latin America & Caribbean,Üst-orta,income,2012,2024,13,52886363.0,38.541,38.4532,-0.3952,yatay,-0.1202,yatay,0.3102,yatay,2.712,genişledi,-1.5239,daraldı,-0.3078,0.3438,-0.036,12
+TUR,Türkiye,Europe & Central Asia,Üst-orta,consumption,2002,2019,18,82579440.0,48.7565,47.6113,-0.3692,yatay,0.1278,yatay,0.2675,yatay,17.9853,genişledi,-1.3138,daraldı,-1.1466,0.6907,0.4559,17
+MWI,Malawi,Sub-Saharan Africa,Düşük,consumption,2004,2019,4,19183274.16,54.1775,53.7318,-0.2775,yatay,0.0176,yatay,0.7385,yatay,0.0,yatay,-0.2174,yatay,0.1016,0.3441,-0.4457,15
+JPN,Japan,East Asia & Pacific,Yüksek,income,2008,2020,13,126261000.0,58.6158,59.5724,-0.0781,yatay,1.0079,genişledi,0.425,yatay,0.3006,yatay,0.5409,yatay,-0.116,0.1632,-0.0472,12
+TWN,"Taiwan, China",East Asia & Pacific,Yüksek,income,1981,2021,16,23487509.0,62.2088,61.2475,-0.0724,yatay,-0.0046,yatay,-0.1143,yatay,-0.0336,yatay,-0.1458,yatay,0.6861,0.2592,-0.9453,40
+TZA,Tanzania,Sub-Saharan Africa,Alt-orta,consumption,2000,2018,4,57294404.6,53.6783,52.9176,0.2172,yatay,0.8371,yatay,0.5133,yatay,0.5604,yatay,-1.7659,daraldı,0.5761,0.1846,-0.7607,18
+CHE,Switzerland,Europe & Central Asia,Yüksek,income,2006,2023,18,8888822.0,55.6462,58.7047,0.3278,yatay,-0.1129,yatay,1.1135,genişledi,-2.5494,daraldı,-0.1689,yatay,-1.3809,-0.6056,1.9865,17
+UGA,Uganda,Sub-Saharan Africa,Düşük,consumption,2002,2023,7,48887544.47,50.2498,51.5904,0.3517,yatay,0.102,yatay,-0.0216,yatay,0.0,yatay,1.7001,genişledi,0.6056,-0.4432,-0.1624,21
+CYP,Cyprus,Europe & Central Asia,Yüksek,income,2004,2023,20,1344976.0,61.8724,62.381,0.379,yatay,0.1551,yatay,0.7833,yatay,-1.5083,daraldı,-0.2838,yatay,-0.0531,0.6461,-0.593,19
+FIN,Finland,Europe & Central Asia,Yüksek,income,2003,2023,21,5583911.0,68.1999,68.3875,0.3887,yatay,0.1513,yatay,0.2089,yatay,-2.7152,daraldı,0.2549,yatay,0.0505,-0.0761,0.0256,20
+ISL,Iceland,Europe & Central Asia,Yüksek,income,2003,2019,17,360563.0,70.5856,68.545,0.4056,yatay,0.5123,yatay,0.0529,yatay,-2.9895,daraldı,1.4471,genişledi,2.8053,-1.7015,-1.1038,16
+SVN,Slovenia,Europe & Central Asia,Yüksek,income,2004,2023,20,2120461.0,70.5551,70.6804,0.5195,yatay,0.6764,yatay,0.7785,yatay,0.3748,yatay,-0.2217,yatay,-0.873,-0.1588,1.0317,19
+CRI,Costa Rica,Latin America & Caribbean,Yüksek,income,2010,2025,16,5152950.0,42.7094,44.0534,0.5708,yatay,0.6826,yatay,0.0714,yatay,4.2366,genişledi,0.7697,yatay,-0.0686,-0.9762,1.0448,15
+BEL,Belgium,Europe & Central Asia,Yüksek,income,2003,2018,16,11427054.0,65.8063,68.242,0.5922,yatay,0.0321,yatay,0.732,yatay,-1.6353,daraldı,0.9774,yatay,-0.232,-0.8634,1.0954,15
+ISR,Israel,"Middle East, North Africa, Afghanistan & Pakistan",Yüksek,income,1979,2022,26,9557500.0,51.0337,49.5878,0.6985,yatay,0.649,yatay,0.2573,yatay,7.2881,genişledi,0.8244,yatay,2.079,0.158,-2.237,43
+LVA,Latvia,Europe & Central Asia,Yüksek,income,2004,2023,20,1883710.0,60.1869,57.8474,0.7416,yatay,1.4747,genişledi,-0.2749,yatay,26.2118,genişledi,0.6573,yatay,1.4465,-2.2157,0.7692,19
+IRL,Ireland,Europe & Central Asia,Yüksek,income,2003,2018,16,4898022.0,59.5794,64.436,0.7749,yatay,0.3264,yatay,2.5971,genişledi,0.7539,yatay,0.1431,yatay,-2.5422,0.1892,2.353,15
+MOZ,Mozambique,Sub-Saharan Africa,Düşük,consumption,1996,2022,6,32734559.12,41.4172,46.9961,0.8528,yatay,0.9032,yatay,-0.158,yatay,0.0,yatay,0.959,yatay,0.5362,0.7843,-1.3206,26
+AUS,Australia,East Asia & Pacific,Yüksek,income,1995,2020,10,25649248.0,57.1095,58.4198,0.9086,yatay,0.6889,yatay,0.6732,yatay,-3.734,daraldı,-0.317,yatay,-0.2014,-1.3527,1.5542,25
+PAN,Panama,Latin America & Caribbean,Yüksek,income,2008,2024,15,4515577.0,39.9155,40.4273,0.9252,yatay,0.7451,yatay,0.3561,yatay,15.4073,genişledi,1.8865,genişledi,-0.5447,-0.3053,0.8499,16
+BRA,Brazil,Latin America & Caribbean,Üst-orta,income,2012,2024,13,211998573.0,40.4492,42.2769,1.0032,genişledi,0.9829,yatay,0.8407,yatay,5.1039,genişledi,1.1634,genişledi,-0.2868,-0.5745,0.8613,12
+CZE,Czechia,Europe & Central Asia,Yüksek,income,2004,2023,20,10864042.0,68.6904,70.2727,1.0085,genişledi,1.7797,genişledi,0.4074,yatay,3.6163,genişledi,0.1775,yatay,-1.6631,-0.1177,1.7808,19
+ROU,Romania,Europe & Central Asia,Yüksek,consumption,1999,2021,19,19122059.0,63.3057,64.0054,1.0269,genişledi,0.9351,yatay,0.7496,yatay,17.8399,genişledi,0.9101,yatay,-0.519,-0.8196,1.3386,22
+ESP,Spain,Europe & Central Asia,Yüksek,income,2007,2023,17,48352528.0,57.0107,57.4209,1.0852,genişledi,1.0753,genişledi,0.4355,yatay,-0.0362,yatay,0.7734,yatay,-0.1361,-0.2335,0.3696,16
+LKA,Sri Lanka,South Asia,Alt-orta,consumption,2002,2019,6,21803000.0,52.2237,55.0393,1.1918,genişledi,1.6981,genişledi,0.653,yatay,4.4448,genişledi,1.0504,genişledi,0.4188,-1.1144,0.6956,17
+GBR,United Kingdom,Europe & Central Asia,Yüksek,income,1994,2021,28,66984000.0,54.7464,58.0793,1.2122,genişledi,1.2567,genişledi,0.7234,yatay,-0.1189,yatay,1.1675,genişledi,-0.3506,-2.5429,2.8935,27
+ECU,Ecuador,Latin America & Caribbean,Üst-orta,income,2007,2025,19,18289896.0,39.8188,43.65,1.2309,genişledi,1.3836,genişledi,0.6601,yatay,4.8222,genişledi,1.7176,genişledi,-0.2745,-2.4953,2.7698,18
+GRC,Greece,Europe & Central Asia,Yüksek,income,2003,2023,21,10407351.0,57.2483,60.4799,1.253,genişledi,1.1174,genişledi,0.9595,yatay,-3.1075,daraldı,0.4107,yatay,-1.2981,-1.21,2.5081,20
+ZAF,South Africa,Sub-Saharan Africa,Üst-orta,consumption,2005,2022,5,63087287.9,34.9748,37.14,1.3425,genişledi,1.6631,genişledi,0.543,yatay,3.0069,genişledi,5.9643,genişledi,-0.6484,-1.5168,2.1652,17
+ARM,Armenia,Europe & Central Asia,Üst-orta,consumption,1999,2018,19,2969000.0,57.702,62.2424,1.5171,genişledi,1.432,genişledi,-0.2815,yatay,3.5365,genişledi,1.2348,genişledi,0.8175,-2.9959,2.1783,19
+VNM,Viet Nam,East Asia & Pacific,Alt-orta,consumption,2010,2022,7,99680655.0,52.3896,56.2269,1.6198,genişledi,1.3571,genişledi,1.6412,genişledi,19.6213,genişledi,0.0341,yatay,-0.3448,-0.6205,0.9652,12
+GTM,Guatemala,Latin America & Caribbean,Üst-orta,income,2000,2023,4,18124838.0,41.3486,44.6982,1.7236,genişledi,1.7008,genişledi,0.9697,yatay,-3.1079,daraldı,3.2311,genişledi,-1.783,-1.5666,3.3495,23
+KAZ,Kazakhstan,Europe & Central Asia,Üst-orta,consumption,2005,2021,17,19743603.0,47.7599,65.4983,1.7244,genişledi,2.2846,genişledi,2.1109,genişledi,10.8904,genişledi,0.2655,yatay,-5.2742,-2.0409,7.3151,16
+SVK,Slovak Republic,Europe & Central Asia,Yüksek,income,2004,2023,20,5426740.0,67.1315,70.9331,1.7618,genişledi,1.871,genişledi,0.0712,yatay,8.4198,genişledi,1.9997,genişledi,-0.202,-2.3655,2.5675,19
+CHL,Chile,Latin America & Caribbean,Yüksek,income,2006,2024,9,19764771.0,45.8511,49.4267,1.8808,genişledi,2.1018,genişledi,1.463,genişledi,21.6085,genişledi,1.654,genişledi,-0.6571,-1.0338,1.6909,18
+POL,Poland,Europe & Central Asia,Yüksek,consumption,1998,2019,22,37965475.0,59.947,62.0245,2.2279,genişledi,2.3015,genişledi,1.6915,genişledi,13.4233,genişledi,0.7457,yatay,-1.1656,-1.2393,2.4049,21
+HND,Honduras,Latin America & Caribbean,Alt-orta,income,2011,2024,11,10825703.0,38.1904,42.6823,2.3011,genişledi,2.8503,genişledi,1.1566,genişledi,3.0899,genişledi,4.3816,genişledi,-1.0108,-1.6224,2.6332,13
+GEO,Georgia,Europe & Central Asia,Üst-orta,consumption,1998,2024,27,3699557.0,50.4757,57.5319,2.3521,genişledi,2.48,genişledi,1.71,genişledi,2.8625,genişledi,0.9526,yatay,-3.1504,-3.6967,6.8471,26
+FRA,France,Europe & Central Asia,Yüksek,income,2008,2019,12,67382061.0,60.9722,62.7646,2.4631,genişledi,2.2267,genişledi,2.1516,genişledi,1.174,genişledi,1.3849,genişledi,-0.4545,-1.8983,2.3529,11
+ARG,Argentina,Latin America & Caribbean,Üst-orta,income,2003,2024,21,42165780.0,38.0626,45.2462,2.8002,genişledi,3.3775,genişledi,1.8198,genişledi,3.937,genişledi,1.6063,genişledi,-1.9983,-4.1559,6.1542,21
+MYS,Malaysia,East Asia & Pacific,Üst-orta,income,2003,2021,8,34472422.24,42.5305,48.1368,3.3174,genişledi,3.829,genişledi,2.0583,genişledi,23.9625,genişledi,2.1388,genişledi,-1.6827,-3.2671,4.9497,18
+SRB,Serbia,Europe & Central Asia,Üst-orta,consumption,2003,2019,12,6945235.0,58.68,64.3819,3.3743,genişledi,3.5099,genişledi,2.5448,genişledi,5.1956,genişledi,1.5842,genişledi,-3.7915,-2.9685,6.76,16
+PRY,Paraguay,Latin America & Caribbean,Üst-orta,income,2002,2021,20,6684182.0,38.7711,47.436,3.4446,genişledi,3.7966,genişledi,2.3586,genişledi,12.1904,genişledi,4.0349,genişledi,-2.0983,-4.137,6.2352,19
+PRT,Portugal,Europe & Central Asia,Yüksek,income,2003,2020,18,10297081.0,53.338,58.4058,3.5686,genişledi,3.5046,genişledi,2.2522,genişledi,5.9529,genişledi,2.3086,genişledi,-1.8087,-3.5508,5.3595,17
+UKR,Ukraine,Europe & Central Asia,Üst-orta,consumption,2002,2020,19,44680014.0,62.4759,70.1569,3.9688,genişledi,3.7906,genişledi,4.0488,genişledi,13.9886,genişledi,0.6546,yatay,-3.3325,-1.9681,5.3005,18
+THA,Thailand,East Asia & Pacific,Üst-orta,consumption,2014,2024,11,71668011.0,51.9154,56.4183,4.0645,genişledi,3.962,genişledi,2.0021,genişledi,8.3533,genişledi,2.2496,genişledi,-1.03,-1.749,2.779,10
+CAN,Canada,North America,Yüksek,income,2012,2022,11,38935934.0,57.6159,60.8621,4.0973,genişledi,4.8996,genişledi,3.7084,genişledi,-1.3106,daraldı,0.2821,yatay,-2.1335,-1.5694,3.7029,10
+BIH,Bosnia and Herzegovina,Europe & Central Asia,Üst-orta,consumption,2007,2021,4,3244907.0,54.0894,60.6102,4.2519,genişledi,5.1707,genişledi,2.926,genişledi,-1.7756,belirsiz,1.0414,genişledi,-2.6773,-3.8435,6.5208,14
+MRT,Mauritania,Sub-Saharan Africa,Alt-orta,consumption,2000,2019,5,4547161.8,49.8804,58.3305,4.297,genişledi,4.7185,genişledi,3.5593,genişledi,0.1013,yatay,2.6041,genişledi,-3.1539,-5.2962,8.4501,19
+TUN,Tunisia,"Middle East, North Africa, Afghanistan & Pakistan",Alt-orta,consumption,2005,2021,4,12064885.76,53.0442,59.1724,4.3725,genişledi,4.8822,genişledi,3.8181,genişledi,9.3243,genişledi,1.5809,genişledi,-2.2571,-3.8712,6.1283,16
+KGZ,Kyrgyz Republic,Europe & Central Asia,Alt-orta,consumption,2004,2024,21,7221868.0,55.5083,66.2151,4.4129,genişledi,5.5627,genişledi,4.2383,genişledi,0.5483,yatay,1.3388,genişledi,-4.1085,-6.653,10.7615,20
+PER,Peru,Latin America & Caribbean,Üst-orta,income,2004,2024,21,34217848.0,40.9171,49.7221,4.644,genişledi,5.3297,genişledi,3.6915,genişledi,7.3889,genişledi,2.8024,genişledi,-4.1396,-5.1408,9.2804,20
+HRV,Croatia,Europe & Central Asia,Yüksek,income,2009,2021,13,3878981.0,58.5953,63.4604,4.8052,genişledi,5.0345,genişledi,4.8841,genişledi,24.5868,genişledi,1.1872,genişledi,-1.619,-2.6875,4.3064,12
+BLR,Belarus,Europe & Central Asia,Üst-orta,consumption,1998,2020,23,9379952.0,58.6507,71.1444,5.0432,genişledi,5.3769,genişledi,5.049,genişledi,29.4773,genişledi,0.8663,yatay,-6.38,-4.5324,10.9124,22
+SLV,El Salvador,Latin America & Caribbean,Üst-orta,income,2000,2023,23,6309624.0,40.4752,50.011,5.3577,genişledi,6.1073,genişledi,3.7899,genişledi,3.5421,genişledi,3.7558,genişledi,-3.9739,-6.8402,10.8141,23
+KEN,Kenya,Sub-Saharan Africa,Alt-orta,consumption,2005,2022,5,54980444.14,46.3377,53.5663,5.4686,genişledi,6.5711,genişledi,4.5371,genişledi,-0.9647,yatay,2.1327,genişledi,-4.7061,-2.5224,7.2285,17
+URY,Uruguay,Latin America & Caribbean,Yüksek,income,2006,2019,14,3397206.0,43.0746,48.9159,5.4841,genişledi,5.5805,genişledi,3.7348,genişledi,21.0985,genişledi,4.2783,genişledi,-1.7456,-3.9999,5.7454,13
+BOL,Bolivia,Latin America & Caribbean,Alt-orta,income,2005,2024,19,12413315.0,35.3329,49.153,5.7466,genişledi,6.5645,genişledi,3.9774,genişledi,10.1703,genişledi,4.5226,genişledi,-4.5499,-7.5859,12.1358,19
+IDN,Indonesia,East Asia & Pacific,Üst-orta,consumption,2015,2025,11,285721236.0,54.7351,59.613,6.7707,genişledi,7.588,genişledi,6.738,genişledi,3.7492,genişledi,0.3615,yatay,-3.2984,-1.4697,4.7681,10
+MKD,North Macedonia,Europe & Central Asia,Üst-orta,income,2009,2019,11,1876262.0,48.25,55.8594,9.3754,genişledi,10.1398,genişledi,4.974,genişledi,20.7124,genişledi,4.6085,genişledi,-1.4611,-6.3233,7.7844,10
+MDA,Moldova,Europe & Central Asia,Üst-orta,consumption,2006,2018,13,2707203.0,55.0435,69.3686,12.7242,genişledi,14.9418,genişledi,12.131,genişledi,2.8949,genişledi,3.2973,genişledi,-7.4101,-5.4848,12.8949,12

@@ -1,2 +1,5 @@
 # veri_analizi_projeleri
-ülkelere göre orta sınıfın kayboluşu
+
+| Proje | Soru |
+|---|---|
+| [Orta sınıf analizi](orta_sinif_analizi/) | Orta sınıf gerçekten kayboluyor mu? Hangi ülkelerde, hangi tanıma göre? |
